@@ -41,6 +41,7 @@ function fraseMotivadora() {
     "Sigue aprendiendo",
     "El esfuerzo merece la pena",
     "Cada error enseña algo",
+    "Ilde"
   ];
 
   // TODO:
