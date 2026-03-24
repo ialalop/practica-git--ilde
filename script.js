@@ -3,7 +3,7 @@
 // ============================
 
 function mostrarMensaje() {
-  let nombre = document.getElementById("nombre").value;
+  let nombre = document.getElementById("Luis").value;
 
   // TODO: mostrar mensaje en pantalla
 }
